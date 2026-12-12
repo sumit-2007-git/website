@@ -141,7 +141,7 @@ include a copy of the following files in your issue:
 
 * `ios/Runner.xcodeproj/project.pbxproj`
 * `ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme`
-   (or the xcsheme for the flavor used)
+   (or the xcscheme for the flavor used)
 
 <Tabs key="darwin-platform">
 <Tab name="iOS project">
@@ -237,7 +237,7 @@ To undo this migration:
 
 ## How to use a Swift Package Manager Flutter plugin that requires a higher OS version
 
-If a Swift Package Flutter Manager plugin requires a higher OS version than
+If a Swift Package Manager Flutter plugin requires a higher OS version than
 the project, you might get an error like this:
 
 ```plaintext
